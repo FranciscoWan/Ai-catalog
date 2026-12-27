@@ -40,6 +40,7 @@ Includes text generation, image creation, video editing, music production, data 
 | **CapCut** | [capcut.com](https://www.capcut.com) | Online video editor with AI tools like background removal and auto-captions. |
 | **Kling AI** | [app.klingai.com/global](https://app.klingai.com/global) | Advanced AI video generation platform for realistic and creative results. |
 | **Wan** | [wan.video](https://wan.video) | AI-powered platform for creating high-quality videos from text or image prompts. |
+| **LobbyClip** | [lobbyclip.com](https://www.lobbyclip.com/) | Creates 1–15-second Hotel Lobby-style duo videos from two photos; paid, 480p/720p MP4. |
 
 ---
 
