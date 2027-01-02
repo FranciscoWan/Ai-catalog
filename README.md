@@ -40,6 +40,7 @@ Includes text generation, image creation, video editing, music production, data 
 | **CapCut** | [capcut.com](https://www.capcut.com) | Online video editor with AI tools like background removal and auto-captions. |
 | **Kling AI** | [app.klingai.com/global](https://app.klingai.com/global) | Advanced AI video generation platform for realistic and creative results. |
 | **Wan** | [wan.video](https://wan.video) | AI-powered platform for creating high-quality videos from text or image prompts. |
+| **GenPlenty** | [genplenty.com](https://genplenty.com/) | Animate a photo or a generated first frame with a motion prompt and preview the credit cost before rendering (paid subscription). |
 
 ---
 
